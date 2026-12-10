@@ -4,7 +4,9 @@ An n8n workflow that does the first pass on start-up applications for an investm
 
 The demo runs for **Monte Agner Ventures**, a fictional impact VC fund (urban mobility and climate, pre-seed to Series A).
 
-**▶ Watch the demo (2.5 min): [YouTube link]**
+[![Watch the demo (2.5 min)](https://img.youtube.com/vi/CibaMJdbEvM/maxresdefault.jpg)](https://youtu.be/CibaMJdbEvM)
+
+**▶ [Watch the demo on YouTube (2.5 min)](https://youtu.be/CibaMJdbEvM)**
 
 > Rules check facts, AI reads and judges, people decide.
 
